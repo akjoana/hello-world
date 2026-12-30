@@ -1,0 +1,1 @@
+Hello GitHub! This file verifies that local Git and SSH push work from this Windows computer.
